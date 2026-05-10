@@ -1,0 +1,60 @@
+/* Boiler Plate */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: gilroy;
+}
+
+html,
+body{
+    height: 100%;
+    width: 100%;
+}
+/* ---Boiler Plate code ends here  */
+
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: #111;
+    /* now the chinld items will come in center  */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#cursor{
+    height: 10px;
+    width: 10px;
+    background-color: white;
+    border-radius: 50%;
+    position: fixed; /*when I scroll pages, still it will fixed at its position */
+    font-size: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    z-index: 9;
+}
+
+#image{
+    height: 30vw;
+    width: 60vw;
+    background-color: red;
+    position: relative; /*now all the childs will be in control of image div(Parent)*/
+}
+
+#image img{ /*img tag which is in image div*/
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+/*Now the cursor will not gitter, it will be clearly visible.*/
+#overlay{
+    background-color: transparent;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    z-index: 10;
+}

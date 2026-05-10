@@ -1,0 +1,94 @@
+/* Boiler Plate */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: gilroy;
+    color: #fff;
+}
+
+html,
+body{
+    height: 100%;
+    width: 100%;
+}
+/* ---Boiler Plate code ends here  */
+
+body{
+    overflow-x: hidden; /*Now I will not be able to scroll in x axis */
+}
+
+/* #page1{
+    height: 100%;
+    width: 100%;
+    background-color: lightblue;
+
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#page2{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(39, 130, 248);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-direction: column;
+    gap: 50px;
+}
+#page3{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(8, 130, 191);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#box{
+    height: 300px;
+    width: 300px;
+    background-color: crimson;
+}
+
+h1{
+    font-size: 60px;
+    position: relative;
+    background-color: red;
+    padding: 10px;
+    color: black;
+}
+h2{
+    font-size: 60px;
+    padding: 10px;
+    position: relative;
+    background-color: yellow;
+    color: black;
+} */
+
+
+#page1{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+#page2{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(119, 212, 243);
+    padding: 5vw 0;
+}
+#page3{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+#page2 h1{
+    font-size: 30vw;
+    color: black;
+    font-weight: 600;
+    text-transform: uppercase;
+}

@@ -1,0 +1,223 @@
+@font-face { 
+    font-family: china;
+    src: url(./3856NeueMachina.ttf);
+}
+
+/* Boiler Plate */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+html,
+body{
+    height: 100%;
+    width: 100%;
+}
+/* ---Boiler Plate code ends here  */
+
+body{
+    overflow-x: hidden;
+}
+
+section{
+    position: relative;
+    min-height: 100vh; /* minimum height, but can grow if content increases*/
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 100px;
+    
+}
+.part2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+}  
+nav h1{
+    font-size: 50px;
+}
+nav h1 i{ /*star icon*/
+    rotate: 45deg;
+    display: inline-block;
+    font-size: 50px;
+}
+nav h4{
+    font-size: 25px;
+    font-weight: 500;
+}
+nav button{
+    padding: 22px 40px;
+    font-size: 22px;
+    background-color: transparent;
+    border-radius: 10px;
+    font-weight: 600;
+    border: 1px solid #000;
+}
+
+.center{
+    display: flex;
+    height: 85vh;
+    width: 100%;
+    padding: 70px 100px;
+}
+.center_part1{
+    height: 100%;
+    width: 45%;
+}
+.center_part1 h1{
+    font-family: china;
+    font-size: 100px;
+    line-height: 1;
+}
+.center_part1 p{
+    font-size: 30px;
+    width: 80%;
+    margin-top: 50px;
+    margin-bottom: 35px;
+}
+.center_part1 button{
+    background-color: black;
+    color: #fff;
+    border-radius: 15px;
+    padding: 22px 40px;
+    font-size: 25px;
+    font-weight: 600;
+    border: none;
+}
+.center_part2{ /*Parent*/
+    height: 100%;
+    width: 55%;
+    position: relative;
+}
+.center_part2 img{ /*Child*/
+    height: 100%;
+    position: absolute;
+    right: 3vw;
+}
+
+.section1bottom{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 100px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.section1bottom img{
+    width: 200px;          /* same width for all */
+    height: 150px;          /* same height for all */
+    object-fit: contain;   /* keeps logo ratio without stretching */
+    display: block;
+    
+    /* 
+    Default Image (inline):
+    There is usually a tiny gap under the image.
+
+    Block Image:
+    The image fits perfectly inside its container without extra space. */
+}
+
+.section2 .services{
+    padding: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+}
+.services h3{
+    background-color: #9AE975;
+    font-weight: 500;
+    padding: 5px 10px 5px 10px; /*up left bottom right*/
+    border-radius: 5px;
+    font-family: china;
+    font-size: 60px;
+}
+.services p{
+    width: 130vh;
+    font-size: 25px;
+    font-weight: 550;
+}
+
+.container{
+    height: 80%;
+    width: 100%;
+    padding: 40px 120px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.elem{
+    flex-shrink: 0; /*They will not shrink themselves*/
+    height: 450px;
+    width: 40%;
+    border: 3px solid black;
+    border-radius: 10%;
+    margin-bottom: 50px;
+    box-shadow: 0px 15px 0px black;/*x_axis, y_axis, blur, color*/
+    padding: 50px;
+    display: flex;
+}
+.elemPart1{
+    height: 100%;
+    width: 50%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-direction: column;
+}
+.elemPart2{
+    height: 100%;
+    width: 50%;
+}
+.elemPart2 img{
+    height: 100%;
+}
+.elemPart1 h2{
+    font-size: 35px;
+    font-family: china;
+    width: 75%;
+    padding: 0px 5px;
+    border-radius: 10px;
+    font-weight: 500;
+    background-color: #9AE975;
+}
+.elemPart1 h4{
+    display: flex;
+    align-items: center;
+    font-size: 25px;
+    font-weight: 550;
+    gap: 20px;
+}
+.elemPart1 h4 i{
+    padding: 15px;
+    background-color: black;
+    color: #fff;
+    border-radius: 50%;
+    font-weight: 900;
+}
+.black{
+    background-color: black;
+}
+
+.line1 .elemPart1 h4{
+    color: white;
+}
+.line1 .elemPart1 h4 i{
+    color: black;
+    background-color: white;
+}
+
+.line2 .elemPart1 h4{
+    color: white;
+}
+.line2 .elemPart1 h4 i{
+    color: black;
+    background-color: white;
+}

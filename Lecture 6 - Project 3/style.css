@@ -1,0 +1,32 @@
+/* Boiler Plate */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;/*All elements will be white in color*/
+}
+
+html,
+body{
+    height: 100%;
+    width: 100%;
+}
+/* ---Boiler Plate code ends here  */
+
+body{
+    background-color: #111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+h1{
+    font-size: 100px;
+    /* background-color: red; */
+    overflow: hidden; /*Important*/
+}
+
+/* Important */
+h1 span{ /*now spna has becme inline block element*/
+    display: inline-block;
+}
