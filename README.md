@@ -112,9 +112,6 @@ git clone https://github.com/premkumarshaw04/GSAP-Animations.git
 
 ---
 
-## 👨‍💻 Author
-
-**Prem Kumar Shaw**
 - GitHub: [@premkumarshaw04](https://github.com/premkumarshaw04)
 
 ---
